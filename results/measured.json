@@ -1,0 +1,769 @@
+{
+  "说明": "本文件由 tools/measure.js 直接调用 index.html 内的原始函数生成，未做任何手工修改。",
+  "运行环境": {
+    "浏览器": "Microsoft Edge (Chromium) 无头模式",
+    "模型": "TensorFlow.js 4.22.0 + MobileNet 2.1.1（CDN）",
+    "主程序字节数": 781131
+  },
+  "样本": {
+    "内嵌图片数": 20,
+    "演示条目数": 16,
+    "预计算特征向量条目数": 5,
+    "特征向量维度": 5,
+    "分类头": {
+      "kernelLen": 5120,
+      "biasLen": 5,
+      "classes": [
+        "keys",
+        "headphones",
+        "bottle",
+        "wallet",
+        "backpack"
+      ]
+    },
+    "图像输入": "224 x 224，归一化到 [-1, 1]"
+  },
+  "图像检索": {
+    "相似度矩阵条目": [
+      "demo-keys",
+      "demo-head",
+      "demo-bottle",
+      "demo-wallet",
+      "demo-pack"
+    ],
+    "相似度矩阵": [
+      [
+        1,
+        0,
+        0.0013,
+        0.0014,
+        0.0022
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0.0038
+      ],
+      [
+        0.0013,
+        0,
+        1,
+        0.0009,
+        0.0007
+      ],
+      [
+        0.0014,
+        0,
+        0.0009,
+        1,
+        0.002
+      ],
+      [
+        0.0022,
+        0.0038,
+        0.0007,
+        0.002,
+        1
+      ]
+    ],
+    "同类（对角线）": "1.0000 / 1.0000 / 1.0000 / 1.0000 / 1.0000",
+    "跨类（10 组）": {
+      "n": 10,
+      "max": 0.0038,
+      "min": 0,
+      "avg": 0.0012
+    },
+    "九张查询图 Top-1": [
+      {
+        "q": "keys_0.jpg",
+        "top": [
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 1
+          },
+          {
+            "id": "demo-pack",
+            "name": "双肩背包",
+            "s": 0.0022
+          },
+          {
+            "id": "demo-wallet",
+            "name": "皮质钱包",
+            "s": 0.0014
+          }
+        ]
+      },
+      {
+        "q": "keys_1.jpg",
+        "top": [
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 1
+          },
+          {
+            "id": "demo-pack",
+            "name": "双肩背包",
+            "s": 0.0021
+          },
+          {
+            "id": "demo-wallet",
+            "name": "皮质钱包",
+            "s": 0.0012
+          }
+        ]
+      },
+      {
+        "q": "headphones_0.jpg",
+        "top": [
+          {
+            "id": "demo-head",
+            "name": "入耳式耳机",
+            "s": 1
+          },
+          {
+            "id": "demo-pack",
+            "name": "双肩背包",
+            "s": 0.0038
+          },
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 0
+          }
+        ]
+      },
+      {
+        "q": "headphones_1.jpg",
+        "top": [
+          {
+            "id": "demo-head",
+            "name": "入耳式耳机",
+            "s": 1
+          },
+          {
+            "id": "demo-pack",
+            "name": "双肩背包",
+            "s": 0.0038
+          },
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 0
+          }
+        ]
+      },
+      {
+        "q": "bottle_1.jpg",
+        "top": [
+          {
+            "id": "demo-bottle",
+            "name": "不锈钢水杯",
+            "s": 1
+          },
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 0.0013
+          },
+          {
+            "id": "demo-wallet",
+            "name": "皮质钱包",
+            "s": 0.0009
+          }
+        ]
+      },
+      {
+        "q": "wallet_0.jpg",
+        "top": [
+          {
+            "id": "demo-wallet",
+            "name": "皮质钱包",
+            "s": 1
+          },
+          {
+            "id": "demo-pack",
+            "name": "双肩背包",
+            "s": 0.002
+          },
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 0.0014
+          }
+        ]
+      },
+      {
+        "q": "wallet_1.jpg",
+        "top": [
+          {
+            "id": "demo-wallet",
+            "name": "皮质钱包",
+            "s": 1
+          },
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 0.0046
+          },
+          {
+            "id": "demo-pack",
+            "name": "双肩背包",
+            "s": 0.0029
+          }
+        ]
+      },
+      {
+        "q": "backpack_0.jpg",
+        "top": [
+          {
+            "id": "demo-pack",
+            "name": "双肩背包",
+            "s": 1
+          },
+          {
+            "id": "demo-head",
+            "name": "入耳式耳机",
+            "s": 0.0038
+          },
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 0.0022
+          }
+        ]
+      },
+      {
+        "q": "backpack_1.jpg",
+        "top": [
+          {
+            "id": "demo-pack",
+            "name": "双肩背包",
+            "s": 1
+          },
+          {
+            "id": "demo-bottle",
+            "name": "不锈钢水杯",
+            "s": 0.0041
+          },
+          {
+            "id": "demo-keys",
+            "name": "钥匙串",
+            "s": 0.003
+          }
+        ]
+      }
+    ]
+  },
+  "文字检索": [
+    {
+      "q": "白色蓝牙耳机",
+      "cats": [
+        "headphones"
+      ],
+      "colors": [
+        "白色",
+        "蓝"
+      ],
+      "place": null,
+      "when": "",
+      "top": [
+        {
+          "id": "demo-buds",
+          "name": "白色蓝牙耳机",
+          "s": 1,
+          "kw": [
+            "牙耳机"
+          ]
+        },
+        {
+          "id": "demo-wired",
+          "name": "白色有线耳机",
+          "s": 0.8333,
+          "kw": [
+            "牙耳机"
+          ]
+        },
+        {
+          "id": "demo-head",
+          "name": "入耳式耳机",
+          "s": 0.7222,
+          "kw": [
+            "牙耳机"
+          ]
+        }
+      ]
+    },
+    {
+      "q": "保温杯",
+      "cats": [
+        "bottle"
+      ],
+      "colors": [],
+      "place": null,
+      "when": "",
+      "top": [
+        {
+          "id": "demo-bottle",
+          "name": "不锈钢水杯",
+          "s": 1,
+          "kw": [
+            "保温杯"
+          ]
+        },
+        {
+          "id": "demo-glass",
+          "name": "玻璃水杯",
+          "s": 0.625,
+          "kw": []
+        },
+        {
+          "id": "demo-keys",
+          "name": "钥匙串",
+          "s": 0,
+          "kw": []
+        }
+      ]
+    },
+    {
+      "q": "钥匙",
+      "cats": [
+        "keys"
+      ],
+      "colors": [],
+      "place": null,
+      "when": "",
+      "top": [
+        {
+          "id": "demo-keys",
+          "name": "钥匙串",
+          "s": 1,
+          "kw": [
+            "钥匙"
+          ]
+        },
+        {
+          "id": "demo-keys2",
+          "name": "钥匙串（挂小鸭）",
+          "s": 1,
+          "kw": [
+            "钥匙"
+          ]
+        },
+        {
+          "id": "demo-head",
+          "name": "入耳式耳机",
+          "s": 0,
+          "kw": []
+        }
+      ]
+    },
+    {
+      "q": "食堂丢了钱包",
+      "cats": [
+        "wallet"
+      ],
+      "colors": [],
+      "place": "食堂",
+      "when": "",
+      "top": [
+        {
+          "id": "demo-wallet",
+          "name": "皮质钱包",
+          "s": 0.8889,
+          "kw": [
+            "钱包"
+          ]
+        },
+        {
+          "id": "demo-bottle",
+          "name": "不锈钢水杯",
+          "s": 0.1111,
+          "kw": []
+        },
+        {
+          "id": "demo-note",
+          "name": "线圈笔记本",
+          "s": 0.1111,
+          "kw": []
+        }
+      ]
+    },
+    {
+      "q": "黑色有线耳机",
+      "cats": [
+        "headphones"
+      ],
+      "colors": [
+        "黑色"
+      ],
+      "place": null,
+      "when": "",
+      "top": [
+        {
+          "id": "demo-head",
+          "name": "入耳式耳机",
+          "s": 1,
+          "kw": [
+            "有线耳机"
+          ]
+        },
+        {
+          "id": "demo-wired",
+          "name": "白色有线耳机",
+          "s": 0.8889,
+          "kw": [
+            "有线耳机"
+          ]
+        },
+        {
+          "id": "demo-buds",
+          "name": "白色蓝牙耳机",
+          "s": 0.7778,
+          "kw": [
+            "有线耳机"
+          ]
+        }
+      ]
+    },
+    {
+      "q": "图书馆 雨伞",
+      "cats": [
+        "umbrella"
+      ],
+      "colors": [],
+      "place": "图书馆",
+      "when": "",
+      "top": [
+        {
+          "id": "demo-umb",
+          "name": "折叠雨伞",
+          "s": 0.8889,
+          "kw": [
+            "雨伞"
+          ]
+        },
+        {
+          "id": "demo-keys",
+          "name": "钥匙串",
+          "s": 0.1111,
+          "kw": []
+        },
+        {
+          "id": "demo-card",
+          "name": "校园卡",
+          "s": 0.1111,
+          "kw": []
+        }
+      ]
+    },
+    {
+      "q": "充电宝",
+      "cats": [
+        "powerbank"
+      ],
+      "colors": [],
+      "place": null,
+      "when": "",
+      "top": [
+        {
+          "id": "demo-power",
+          "name": "充电宝",
+          "s": 1,
+          "kw": [
+            "充电宝"
+          ]
+        },
+        {
+          "id": "demo-buds",
+          "name": "白色蓝牙耳机",
+          "s": 0.1875,
+          "kw": [
+            "充电宝"
+          ]
+        },
+        {
+          "id": "demo-keys",
+          "name": "钥匙串",
+          "s": 0,
+          "kw": []
+        }
+      ]
+    },
+    {
+      "q": "手套",
+      "cats": [
+        "glove"
+      ],
+      "colors": [],
+      "place": null,
+      "when": "",
+      "top": [
+        {
+          "id": "demo-glove",
+          "name": "单只针织手套",
+          "s": 1,
+          "kw": [
+            "手套"
+          ]
+        },
+        {
+          "id": "demo-keys",
+          "name": "钥匙串",
+          "s": 0,
+          "kw": []
+        },
+        {
+          "id": "demo-head",
+          "name": "入耳式耳机",
+          "s": 0,
+          "kw": []
+        }
+      ]
+    }
+  ],
+  "得分构成": [
+    {
+      "q": "白色蓝牙耳机",
+      "w": 0.9,
+      "top": [
+        {
+          "id": "demo-buds",
+          "name": "白色蓝牙耳机",
+          "total": 1,
+          "w": 0.9,
+          "cat": 0.5,
+          "txt": 0.3,
+          "col": 0.1,
+          "pl": 0,
+          "when": 0
+        },
+        {
+          "id": "demo-wired",
+          "name": "白色有线耳机",
+          "total": 0.8333,
+          "w": 0.9,
+          "cat": 0.5,
+          "txt": 0.15,
+          "col": 0.1,
+          "pl": 0,
+          "when": 0
+        },
+        {
+          "id": "demo-head",
+          "name": "入耳式耳机",
+          "total": 0.7222,
+          "w": 0.9,
+          "cat": 0.5,
+          "txt": 0.15,
+          "col": 0,
+          "pl": 0,
+          "when": 0
+        }
+      ]
+    },
+    {
+      "q": "食堂丢了钱包",
+      "w": 0.9,
+      "top": [
+        {
+          "id": "demo-wallet",
+          "name": "皮质钱包",
+          "total": 0.8889,
+          "w": 0.9,
+          "cat": 0.5,
+          "txt": 0.3,
+          "col": 0,
+          "pl": 0,
+          "when": 0
+        },
+        {
+          "id": "demo-bottle",
+          "name": "不锈钢水杯",
+          "total": 0.1111,
+          "w": 0.9,
+          "cat": 0,
+          "txt": 0,
+          "col": 0,
+          "pl": 0.1,
+          "when": 0
+        },
+        {
+          "id": "demo-note",
+          "name": "线圈笔记本",
+          "total": 0.1111,
+          "w": 0.9,
+          "cat": 0,
+          "txt": 0,
+          "col": 0,
+          "pl": 0.1,
+          "when": 0
+        }
+      ]
+    }
+  ],
+  "核验判定": [
+    {
+      "said": "充电盒盖内侧贴着一小片透明胶",
+      "feature": true,
+      "where": false,
+      "when": false,
+      "colors": []
+    },
+    {
+      "said": "白色",
+      "feature": false,
+      "where": false,
+      "when": false,
+      "colors": [
+        "白色"
+      ]
+    },
+    {
+      "said": "图书馆二层讨论区",
+      "feature": false,
+      "where": true,
+      "when": false,
+      "colors": []
+    },
+    {
+      "said": "今天上午十点二十",
+      "feature": false,
+      "where": false,
+      "when": true,
+      "colors": []
+    },
+    {
+      "said": "食堂",
+      "feature": false,
+      "where": false,
+      "when": false,
+      "colors": []
+    },
+    {
+      "said": "昨天 20:40",
+      "feature": false,
+      "where": false,
+      "when": false,
+      "colors": []
+    }
+  ],
+  "核验流程模拟": [
+    {
+      "said": "充电盒盖内侧贴着一小片透明胶",
+      "msg": "✓ 核验通过，照片与私聊已开放",
+      "kind": "ok",
+      "dims": [
+        "feature"
+      ],
+      "miss": 0,
+      "dead": false
+    },
+    {
+      "said": "图书馆二层讨论区",
+      "msg": "✗ 细节不匹配，照片保持不变 · 还可尝试 2 次",
+      "kind": "err",
+      "dims": [],
+      "miss": 1,
+      "dead": false
+    },
+    {
+      "said": "今天上午十点二十",
+      "msg": "✓ 区域或时段已记录，还缺一条仅失主知晓的细节",
+      "kind": "warn",
+      "dims": [
+        "when"
+      ],
+      "miss": 0,
+      "dead": false
+    },
+    {
+      "said": "充电盒盖内侧贴着一小片透明胶，图书馆二层讨论区",
+      "msg": "✓ 核验通过，照片与私聊已开放",
+      "kind": "ok",
+      "dims": [
+        "feature",
+        "where"
+      ],
+      "miss": 0,
+      "dead": false
+    },
+    {
+      "said": "白色",
+      "msg": "颜色与外观在照片中已可见，不作为核验依据。请填写一条仅失主知晓的细节，并补充大致区域或时段。",
+      "kind": "warn",
+      "dims": [],
+      "miss": 0,
+      "dead": false
+    },
+    {
+      "said": "食堂",
+      "msg": "颜色与外观在照片中已可见，不作为核验依据。请填写一条仅失主知晓的细节，并补充大致区域或时段。",
+      "kind": "warn",
+      "dims": [],
+      "miss": 0,
+      "dead": false
+    },
+    {
+      "said": "昨天 20:40",
+      "msg": "颜色与外观在照片中已可见，不作为核验依据。请填写一条仅失主知晓的细节，并补充大致区域或时段。",
+      "kind": "warn",
+      "dims": [],
+      "miss": 0,
+      "dead": false
+    },
+    {
+      "said": "杯身有一道划痕",
+      "msg": "✗ 细节不匹配，照片保持不变 · 还可尝试 2 次",
+      "kind": "err",
+      "dims": [],
+      "miss": 1,
+      "dead": false
+    },
+    {
+      "said": "图书馆二层讨论区 今天上午十点二十",
+      "msg": "✓ 核验通过，照片与私聊已开放",
+      "kind": "ok",
+      "dims": [
+        "where",
+        "when"
+      ],
+      "miss": 0,
+      "dead": false
+    },
+    {
+      "said": "充电盒 图书馆二层讨论区",
+      "msg": "✓ 核验通过，照片与私聊已开放",
+      "kind": "ok",
+      "dims": [
+        "feature",
+        "where"
+      ],
+      "miss": 0,
+      "dead": false
+    }
+  ],
+  "连续失败": [
+    {
+      "round": 1,
+      "miss": 1,
+      "dead": false,
+      "msg": "✗ 细节不匹配，照片保持不变 · 还可尝试 2 次"
+    },
+    {
+      "round": 2,
+      "miss": 2,
+      "dead": false,
+      "msg": "✗ 细节不匹配，照片保持不变 · 还可尝试 1 次"
+    },
+    {
+      "round": 3,
+      "miss": 3,
+      "dead": true,
+      "msg": "✗ 连续 3 次细节不匹配，本条线索已关闭。"
+    }
+  ]
+}
